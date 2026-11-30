@@ -47,12 +47,16 @@
 - [ ] Beginner ML project with a public dataset
 - [ ] Java mini-project
 
-## 📊 GitHub Stats
+## 📈 My Learning Journey
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Sho2k&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sho2k&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+| Stage | Focus | Status |
+|-------|-------|--------|
+| 🐍 Python Fundamentals | 48 programs: loops, functions, OOP, file handling | ✅ Done |
+| ⚙️ Advanced Python | Decorators, generators, regex, JSON, multithreading | ✅ Done |
+| 🧠 Data Structures & Algorithms | Searching, sorting, stack, queue, linked list | ✅ Done |
+| 🔐 Security Project | Password Strength Checker with tests | ✅ Done |
+| 🕵️ Ethical Hacking | TryHackMe rooms and labs | 🔄 In progress |
+| 🤖 Machine Learning | First ML project with a public dataset | ⏳ Planned |
 
 ## 📫 Let's Connect
 
