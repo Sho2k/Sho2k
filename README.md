@@ -43,7 +43,7 @@
 ## 🌱 Currently Working On
 
 - [x] Password strength checker (Python)
-- [ ] Password generator and passphrase suggestions (next feature)
+- [X] Password generator and passphrase suggestions (next feature)
 - [ ] Beginner ML project with a public dataset
 - [ ] Java mini-project
 
